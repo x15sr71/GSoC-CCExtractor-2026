@@ -18,12 +18,12 @@ The project makes CCExtractor's development pipeline reliable so future changes 
 | 1 | Fix CI reliability (Sample Platform false-positive chain) | Done |
 | 6 | Improve release pipeline | Done |
 | 2 | Validate & fix real regressions | In progress |
-| 3 | Remove redundant C→Rust code paths | Verified locally · PR raising soon |
+| 3 | Remove redundant C→Rust code paths | PR Open |
 | 5 | Synchronize Flutter GUI with core CLI | Verified locally · PRs raising soon |
 | 4 | Expand regression test coverage | Planned (after Stage 2 is green) |
 
 ---
-
+ 
 ## Merged (GSoC coding period)
 
 ### `CCExtractor/ccextractor`
