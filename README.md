@@ -19,7 +19,7 @@ The project makes CCExtractor's development pipeline reliable so future changes 
 | 6 | Improve release pipeline | Done |
 | 2 | Validate & fix real regressions | In progress |
 | 3 | Remove redundant C→Rust code paths | PR Open |
-| 5 | Synchronize Flutter GUI with core CLI | Verified locally · PRs raising soon |
+| 5 | Synchronize Flutter GUI with core CLI | In progress |
 | 4 | Expand regression test coverage | Planned (after Stage 2 is green) |
 
 ---
