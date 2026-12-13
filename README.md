@@ -105,4 +105,25 @@ I discovered CCExtractor in October 2025 and contributed heavily across the ecos
 
 ---
 
+## Post-GSoC updates (added Dec 2026)
+
+Follow-ups to the items listed above as open/planned:
+
+| Item | Result |
+|------|--------|
+| Stage 2 — blank-line regression fix | [#2324](https://github.com/CCExtractor/ccextractor/pull/2324) merged |
+| Stage 3 — ES-module dead-code removal | [#2327](https://github.com/CCExtractor/ccextractor/pull/2327) merged |
+| Stage 4 — ATSC XMLTV regression coverage | [sample-platform#1003](https://github.com/CCExtractor/sample-platform/pull/1003) merged |
+| Stage 2 — pop-on→roll-up timing | [#2290](https://github.com/CCExtractor/ccextractor/pull/2290) still under review |
+| #2279 (tracking PR), #2291 (draft) | Closed as intended |
+
+Further merged contributions after the program:
+[#2335](https://github.com/CCExtractor/ccextractor/pull/2335) (pin Rust toolchain),
+[#2357](https://github.com/CCExtractor/ccextractor/pull/2357) / [#2423](https://github.com/CCExtractor/ccextractor/pull/2423) (AppImage hardsubx vs FFmpeg 7),
+[#2424](https://github.com/CCExtractor/ccextractor/pull/2424) (mp4 c608 loop spin),
+[#2428](https://github.com/CCExtractor/ccextractor/pull/2428) (pin CI runners),
+[sample-platform#1244](https://github.com/CCExtractor/sample-platform/pull/1244) / [#1247](https://github.com/CCExtractor/sample-platform/pull/1247) (CI cron queue fixes).
+
+---
+
 See [WEEKLY-LOG.md](./WEEKLY-LOG.md) for the week-by-week breakdown.
